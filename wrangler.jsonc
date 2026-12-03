@@ -1,0 +1,8 @@
+{
+  "name": "mkf-digital",
+  "main": "worker.js",
+  "compatibility_date": "2025-09-01",
+  "d1_databases": [
+    { "binding": "DB", "database_name": "mkf-digital-db", "database_id": "PASTE_YOUR_D1_DATABASE_ID_HERE" }
+  ]
+}
