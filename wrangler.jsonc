@@ -4,5 +4,8 @@
   "compatibility_date": "2025-09-01",
   "d1_databases": [
     { "binding": "DB", "database_name": "mkf-digital-db", "database_id": "938c3dd7-cc05-47d6-b05b-cad4fcab6e8a" }
+  ],
+  "r2_buckets": [
+    { "binding": "FILES", "bucket_name": "mkf-digital-files" }
   ]
 }
